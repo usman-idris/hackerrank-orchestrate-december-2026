@@ -1,0 +1,12 @@
+/dataset/
+/output.csv
+/sample-run/
+/code/evaluation/evaluation.md
+/code/evaluation/usage_report.md
+/code/evaluation/scored-traces.jsonl
+/node_modules/
+.env
+.env.*
+*.zip
+log.txt
+agent-trace/

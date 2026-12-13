@@ -1,0 +1,166 @@
+{
+  "method": "Observed local frame thumbnails from the supplied videos at original media timestamps. A cue is usable for clearance only where a served window includes its reviewed timestamp.",
+  "video_cues": [
+    {
+      "asset": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+      "condition": "forward-facing outdoor running",
+      "start_ms": 1200,
+      "end_ms": 1200,
+      "reference": "00:01.2",
+      "detail": "The front-facing outdoor runner is on screen with the training caption."
+    },
+    {
+      "asset": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+      "condition": "side-on view",
+      "start_ms": 33800,
+      "end_ms": 33800,
+      "reference": "00:33.8",
+      "detail": "The side profile shows the blue open-ear clip on the moving runner."
+    },
+    {
+      "asset": "media/hersheys/creme-bars-6s-1071196952278470.mp4",
+      "condition": "Salted Caramel Creme wrapper",
+      "start_ms": 600,
+      "end_ms": 600,
+      "reference": "00:00.6",
+      "detail": "The held Salted Caramel Creme wrapper fills the frame in the opening second."
+    },
+    {
+      "asset": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+      "condition": "train rider visibly holding",
+      "start_ms": 600,
+      "end_ms": 600,
+      "reference": "00:00.6",
+      "detail": "The seated train passenger holds the bar up before tasting it."
+    },
+    {
+      "asset": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+      "condition": "original group-chat problem",
+      "start_ms": 1000,
+      "end_ms": 1000,
+      "reference": "00:01.0",
+      "detail": "The opening reads “Still sorting shifts in the group chat?” above a group chat."
+    },
+    {
+      "asset": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+      "condition": "populated weekly shift schedule",
+      "start_ms": 7300,
+      "end_ms": 7300,
+      "reference": "00:07.3",
+      "detail": "The populated weekly schedule shows staff rows and assignments."
+    },
+    {
+      "asset": "media/att/bring-your-phone-video-1001434886017838.mp4",
+      "condition": "unpriced bring-your-own-phone",
+      "start_ms": 2400,
+      "end_ms": 2400,
+      "reference": "00:02.4",
+      "detail": "The blue title card reads “Same phones. New plan.” with no price shown."
+    },
+    {
+      "asset": "media/att/bring-your-phone-video-1001434886017838.mp4",
+      "condition": "starting monthly price and four-line qualifier",
+      "start_ms": 9400,
+      "end_ms": 9400,
+      "reference": "00:09.4",
+      "detail": "The blue price card shows AT&T Unlimited starting at $25/mo per line and the four-line qualifier."
+    },
+    {
+      "asset": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+      "condition": "cast-led opening",
+      "start_ms": 1000,
+      "end_ms": 1000,
+      "reference": "00:01.0",
+      "detail": "The cast is seated in the opening beneath the “Samsung presents” title."
+    },
+    {
+      "asset": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+      "condition": "explicitly labeled Quick Share",
+      "start_ms": 9900,
+      "end_ms": 9900,
+      "reference": "00:09.9",
+      "detail": "The foldable phone is open and the screen demonstration is labeled “Quick Share.”"
+    },
+    {
+      "asset": "media/cursor/demo-first-review-1533986461599660.mp4",
+      "condition": "presenter visibly at an open laptop",
+      "start_ms": 600,
+      "end_ms": 600,
+      "reference": "00:00.6",
+      "detail": "A presenter is seated behind an open laptop on the desk."
+    },
+    {
+      "asset": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+      "condition": "green-sweater discussion shot",
+      "start_ms": 600,
+      "end_ms": 600,
+      "reference": "00:00.6",
+      "detail": "A speaker in a green sweater sits at the table, with the laptop outside the frame."
+    },
+    {
+      "asset": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+      "condition": "maximum 4-second video slot",
+      "start_ms": 3500,
+      "end_ms": 3500,
+      "reference": "00:03.5",
+      "detail": "The phone scene reads “Order ahead in the app.”",
+      "max_ms": 4000
+    },
+    {
+      "asset": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+      "condition": "visible working pickup-time selector",
+      "start_ms": 6500,
+      "end_ms": 6500,
+      "reference": "00:06.5",
+      "detail": "The phone screen shows the pickup-time selector under “Pick the time that works for you.”"
+    },
+    {
+      "asset": "media/github/automate-release-notes-1123269653856922.mp4",
+      "condition": "automation setup dialog",
+      "start_ms": 4500,
+      "end_ms": 4500,
+      "reference": "00:04.5",
+      "detail": "An automation configuration dialog shows the setup and trigger fields."
+    },
+    {
+      "asset": "media/github/automate-release-notes-1123269653856922.mp4",
+      "condition": "draft with its Highlights section",
+      "start_ms": 10200,
+      "end_ms": 10200,
+      "reference": "00:10.2",
+      "detail": "The generated release-notes draft shows its Highlights section."
+    },
+    {
+      "asset": "media/stripe/get-paid-without-code-956203527035969.mp4",
+      "condition": "purple Payment Links title card",
+      "start_ms": 22600,
+      "end_ms": 22600,
+      "reference": "00:22.6",
+      "detail": "The purple card reads “Start selling in minutes with payment links.”"
+    },
+    {
+      "asset": "media/stripe/share-a-payment-link-1683921193299585.mp4",
+      "condition": "readable example checkout",
+      "start_ms": 23400,
+      "end_ms": 23400,
+      "reference": "00:23.4",
+      "detail": "The example checkout displays its payment-method choices and payment action."
+    },
+    {
+      "asset": "media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+      "condition": "shared meal table visibly",
+      "start_ms": 7700,
+      "end_ms": 7700,
+      "reference": "00:07.7",
+      "detail": "Several people are gathered around a shared table set with groceries and food."
+    },
+    {
+      "asset": "media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+      "condition": "solo kitchen-counter sequence",
+      "start_ms": 7700,
+      "end_ms": 7700,
+      "reference": "00:07.7",
+      "detail": "A single person stands at the kitchen counter with groceries."
+    }
+  ]
+}
